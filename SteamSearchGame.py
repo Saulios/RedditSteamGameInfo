@@ -17,7 +17,7 @@ class SteamSearchGame:
             if self.appid == 0:
                 self.appid = self.appidremoved(self.url_delisted)
         else:
-            self.url = 'https://store.steampowered.com/search/suggest?term=' + self.game_name + '&f=games&cc=us&lang=english'
+            self.url = 'https://store.steampowered.com/search/results?term=' + self.game_name + '&f=games&cc=us&lang=english'
             while True:
                 try:
                     self.gamePage = BeautifulSoup(requests.get(self.url, timeout=30).text, "html.parser")
@@ -99,7 +99,7 @@ class SteamSearchGame:
         if removed:
             games = self.gamePage.select('tr[data-type="app"]')
         else:
-            games = self.gamePage.find_all('a', {'class': 'match'})
+            games = self.gamePage.find_all('a', {'class': 'search_result_row'})
         appid = 0
         game_name = ""
 
@@ -114,7 +114,7 @@ class SteamSearchGame:
             if removed:
                 get_title = game.find('a').text.strip()
             else:
-                get_title = game.find('div', {"class": "match_name"}).text
+                get_title = game.find('div', {"class": "search_name"}).text
             # Get rid of commas to avoid number issues
             get_title = get_title.replace(",", "")
             game_name = self.game_name.replace(",", "")
