@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-**Last updated: November 18, 2026**
+**Last updated: December 31, 2026**
 
 ## 1. Acceptance of Terms
 
@@ -10,17 +10,11 @@ If you do not agree with these terms, please discontinue using the App.
 
 ## 2. Description of the App
 
-The App is a Reddit application built using Reddit's Devvit platform.
-
-It may retrieve publicly available information from external websites and third-party APIs to provide its functionality.
+The App is a Reddit moderation and informational bot built on Reddit's Devvit platform for r/FreeGameFindings. It forwards public post and comment data to a restricted Discord channel so an external companion service can look up public game/store details and giveaway key counts, then posts replies, updates comments, applies flairs, and performs moderator actions on Reddit.
 
 ## 3. External Services
 
-The App may interact with external websites and third-party APIs.
-
-The App does not own or control these external services and is not responsible for their availability, accuracy, content, or privacy practices.
-
-Your use of external services may be subject to their respective terms and policies.
+The App communicates exclusively with discord.com (webhooks and Bot API). The companion service and Discord are operated separately from Reddit and are governed by their own terms and policies. The App is provided without guarantees regarding third-party uptime or store/giveaway accuracy.
 
 ## 4. Acceptable Use
 
