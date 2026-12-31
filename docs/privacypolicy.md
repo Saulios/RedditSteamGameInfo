@@ -10,7 +10,7 @@ The App is built using Reddit's Devvit platform and operates within Reddit.
 
 ## 2. Information Processed
 
-The App processes public r/FreeGameFindings submission and comment data-including post/comment IDs, titles, URLs, flair metadata, comment text, moderation flags, and author usernames-solely to generate game/giveaway summaries, track key availability, and assist moderators. It does not collect private messages, passwords, or advertising profiles.
+The App processes public r/FreeGameFindings submission data (post ID, title, URL, flair metadata, NSFW status, and author username) and filtered public comments (comment ID, post ID, parent ID, comment text, moderation flags, and author username). Comments are pre-filtered on Reddit so that only comments containing Steam/Gleam.io links or giveaway-expiration notices are forwarded. All other user comments are ignored and never transmitted externally. The App does not collect private messages, passwords, or advertising profiles.
 
 ## 3. Data Sharing
 
