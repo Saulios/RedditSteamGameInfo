@@ -14,7 +14,7 @@ The App processes public r/FreeGameFindings submission and comment data-includin
 
 ## 3. Data Sharing
 
-Relevant post, comment, and giveaway-check payloads are sent to a restricted Discord channel accessible to authorized bot operators/moderators and the companion service. Data is not sold or shared.
+Relevant post, comment, and giveaway-check payloads are sent to a private, moderator-restricted Discord channel solely for processing by the automated companion service. Data is not sold or shared.
 
 ## 4. Data Storage and Retention
 
